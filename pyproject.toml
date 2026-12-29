@@ -5,7 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
     "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.8",
+    "pymupdf>=2.3",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.5",
+    "sentence-transformers>=6.3.0",
 ]
 
 [project.scripts]

@@ -4,7 +4,7 @@ langchain-community
 pypdf
 pymupdf
 sentence-transformers
-#faiss-cpu
+faiss-cpu
 chromadb
-langchain-groq
+# langchain-groq
 python-dotenv
